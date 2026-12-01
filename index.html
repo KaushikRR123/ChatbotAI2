@@ -1,0 +1,190 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Schoenen DIS LLP | Digital Solutions</title>
+    <meta name="description" content="Schoenen DIS LLP provides web development, software development, SEO, digital marketing and automation services.">
+
+    <link rel="stylesheet" href="static/style.css">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header class="navbar">
+        <a href="#home" class="logo">SCHOENEN <span>DIS LLP</span></a>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#services">Services</a>
+            <a href="#careers">Careers</a>
+            <a href="#contact">Contact</a>
+        </nav>
+    </header>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <p class="eyebrow">WELCOME TO SCHOENEN DIS LLP</p>
+            <h1>Building Digital Solutions for a Better Future.</h1>
+            <p>
+                We help businesses grow through technology,
+                innovation and creative digital solutions.
+            </p>
+            <a href="#services" class="primary-btn">Explore Our Services</a>
+        </div>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+        <div class="section-heading">
+            <p class="eyebrow">WHO WE ARE</p>
+            <h2>About Our Company</h2>
+        </div>
+
+        <p class="about-text">
+            We are a dedicated digital solutions company committed
+            to helping businesses grow and succeed in the modern
+            digital world. With a focus on quality, innovation,
+            and customer satisfaction, we deliver reliable services
+            that create real value for our clients.
+
+            Our team combines technical expertise with creative
+            thinking to build solutions that meet business requirements.
+        </p>
+    </section>
+
+    <!-- Services -->
+    <section class="section services-section" id="services">
+        <div class="section-heading">
+            <p class="eyebrow">WHAT WE DO</p>
+            <h2>Our Services</h2>
+            <p>Practical digital solutions for business growth.</p>
+        </div>
+
+        <div class="service-grid">
+            <article class="service-card">
+                <div class="service-icon">🌐</div>
+                <h3>Web Development</h3>
+                <p>Modern, responsive and high-performance websites.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">💻</div>
+                <h3>Software Development</h3>
+                <p>Powerful and scalable software solutions.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">📈</div>
+                <h3>SEO</h3>
+                <p>Improve search engine visibility and organic traffic.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">📱</div>
+                <h3>Social Media Marketing</h3>
+                <p>Connect with audiences and grow your brand.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">⚙️</div>
+                <h3>Digital Services</h3>
+                <p>Improve online presence and digital operations.</p>
+            </article>
+
+            <article class="service-card">
+                <div class="service-icon">🛒</div>
+                <h3>E-Commerce & Automation</h3>
+                <p>Online sales, ERP and workflow automation solutions.</p>
+            </article>
+        </div>
+    </section>
+
+    <!-- Careers -->
+    <section class="section" id="careers">
+        <div class="section-heading">
+            <p class="eyebrow">JOIN OUR TEAM</p>
+            <h2>Career Opportunities</h2>
+            <p>Explore our internship opportunities.</p>
+        </div>
+
+        <div class="career-grid">
+            <div class="career-card">Digital Marketing and SEO Internship</div>
+            <div class="career-card">Web Development and Software Internship</div>
+            <div class="career-card">AI Internship</div>
+            <div class="career-card">Cybersecurity Internship</div>
+            <div class="career-card">Data Science Internship</div>
+            <div class="career-card">HR Internship</div>
+        </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact-section" id="contact">
+        <div class="section-heading">
+            <p class="eyebrow">GET IN TOUCH</p>
+            <h2>Contact Us</h2>
+        </div>
+
+        <div class="contact-card">
+            <p><strong>Company:</strong> Schoenen DIS LLP</p>
+            <p><strong>Location:</strong> Veapamoodu Junction, Nagercoil - 629001</p>
+            <p><strong>Phone:</strong>
+                <a href="tel:9489142927">9489142927</a>
+            </p>
+        </div>
+    </section>
+
+    <footer>
+        <p>© 2026 Schoenen DIS LLP. All rights reserved.</p>
+    </footer>
+
+    <!-- Chatbot Toggle Button -->
+    <button class="chat-toggle" id="chat-toggle" aria-label="Open chatbot">
+        <span>💬</span>
+    </button>
+
+    <!-- Chatbot Window -->
+    <div class="chat-window" id="chat-window" aria-label="Schoenen chatbot" aria-hidden="true">
+
+        <div class="chat-header">
+            <div>
+                <h3>Schoenen Assistant</h3>
+                <span>● Online | Company Helpdesk</span>
+            </div>
+
+            <button id="close-chat" aria-label="Close chatbot">×</button>
+        </div>
+
+        <div class="chat-messages" id="chat-messages" aria-live="polite">
+            <div class="bot-message">
+                Hello! Welcome to Schoenen DIS LLP.
+                How can I help you today?
+            </div>
+        </div>
+
+        <div class="quick-questions">
+            <button data-question="What services do you provide?">Services</button>
+            <button data-question="What internships are available?">Internships</button>
+            <button data-question="Where are you located?">Location</button>
+        </div>
+
+        <form class="chat-input-area" id="chat-form">
+            <input
+                type="text"
+                id="user-input"
+                placeholder="Ask me something..."
+                autocomplete="off"
+                aria-label="Type your question"
+                required
+            >
+            <button type="submit" id="send-button">➤</button>
+        </form>
+
+    </div>
+
+    <script src="static/script.js"></script>
+</body>
+</html>
